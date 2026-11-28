@@ -49,7 +49,7 @@ I work with Python, FastAPI, Flask, React, LLM APIs and Power Automate.
 
 | Project | What it does | Tech |
 |---|---|---|
-| [Medical Inventory Optimization](https://github.com/09devyani/medical-inventory-optimization) | Predicts medical inventory demand and finds shortage and overstock patterns | Python, ML, Power BI |
+| [Medical Inventory Optimization](https://github.com/09devyani/medical-inventory-optimazation) | Predicts medical inventory demand and finds shortage and overstock patterns | Python, ML, Power BI |
 | [GenAI Student Chatbot](https://github.com/09devyani/genai-student-chatbot) | Generative AI chatbot for student queries and academic guidance | Python, LLM API, React |
 
 ---
