@@ -32,7 +32,7 @@ I work with Python, FastAPI, Flask, React, LLM APIs and Power Automate.
 |---|---|---|
 | [BBVMS: AI-driven ITSM Analytics](https://github.com/09devyani/bbvms-ai-itsm-analytics) | 5 AI analytics apps (Cone Watch, Trend, Pulse, Mine, Optimize) for SAP AMS: SLA health, trend detection, process mining and ROI-ranked recommendations | FastAPI, React, TypeScript, LLMs, ServiceNow |
 
-### 🏢 Client Projects: GROWMARK S/4HANA Conversion
+### 🏢 Client Projects: US Agribussiness S/4HANA Conversion
 
 | Project | What it does | Tech |
 |---|---|---|
